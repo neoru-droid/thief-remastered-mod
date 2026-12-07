@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.0 [EN / RU]
 
@@ -49,7 +49,7 @@ In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The 
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Тайник Гарретта: мод-меню и .CT таблица для Thief: The Dark Project Remastered
 
