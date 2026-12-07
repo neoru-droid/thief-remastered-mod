@@ -1,11 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/thief-remastered/)
 
 # Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.0 [EN / RU]
 
 In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The Dark Project Remastered** (verified on Steam build `27108750`, Windows and Steam Deck). All releases are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-**[Showcase & Demo Video](https://neoru-droid.github.io/en/games/thief-remastered/)** · **[GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest)** · **[Patch Alerts on Telegram](https://t.me/neoru_droid)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/thief-remastered/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33)
 
 ![Garrett's Stash v1.0 cover](docs/cover_wide_en.png)
 
@@ -44,7 +46,6 @@ In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The 
    WINEDLLOVERRIDES="version=n,b" %command%
    ```
 3. Press **F1** or **L3 + R3** in-game.
-
 <!-- NEORU_EN_END -->
 
 ---
@@ -55,7 +56,9 @@ In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The 
 
 Мод-меню (+24) и отдельная таблица Cheat Engine (+17) для Steam-версии **Thief: The Dark Project Remastered** (сборка `27108750`, Windows и Steam Deck).
 
-**[Видео-демо и скриншоты](https://neoru-droid.github.io/games/thief-remastered/)** · **[Скачать в Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest)** · **[Обновления в Telegram](https://t.me/neoru_droid)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/thief-remastered/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Обложка мод-меню «Тайник Гарретта» для Thief: The Dark Project Remastered](docs/cover_wide.png)
 
