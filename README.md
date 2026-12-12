@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/thief-remastered/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/thief-remastered/)
 
 # Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.1 [EN / RU]
 
 In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The Dark Project Remastered** (verified on Steam build `27330325`, Windows and Steam Deck). All releases are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/thief-remastered/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/thief-remastered/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33)
 
@@ -56,7 +56,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/re
 
 Мод-меню (+24) и отдельная таблица Cheat Engine (+17) для Steam-версии **Thief: The Dark Project Remastered** (сборка `27330325`, Windows и Steam Deck).
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/thief-remastered/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/thief-remastered/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -99,6 +99,6 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/re
 
 ---
 
-Страница игры и каталог: https://neoru-droid.github.io/games/thief-remastered/
+Страница игры и каталог: https://neoru-droid.com/games/thief-remastered/
 Обновления в Telegram: https://t.me/neoru_droid
 Поддержка на Boosty: https://boosty.to/cd_tixo
