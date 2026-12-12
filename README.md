@@ -14,7 +14,7 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/re
 ## Download
 
 - **[Thief_Remastered_ModMenu_v1.1.zip](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_Remastered_ModMenu_v1.1.zip)** (in-game menu + bilingual `.CT`) · [VirusTotal (0 / 67)](https://www.virustotal.com/gui/file/3772ec27dd24e3030786fcfa3f14445bd8fdee4548fdffd63f96575ee77ce78d) · [version.dll VT (0 / 68)](https://www.virustotal.com/gui/file/f287cce06280131e4fc4db0f01d90bf3f3ca9786929940ad9d2a32eed8cb6584)
-- **[Thief_The_Dark_Project_Remastered_v1.1.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 61)](https://www.virustotal.com/gui/file/8debba8f6b42050c50018e6e6de44d745354256fc9c7be633849713d60154cb)
+- **[Thief_The_Dark_Project_Remastered_v1.1.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 61)](https://www.virustotal.com/gui/file/8debba8f6b42050c050018e6e6de44d745354256fc9c7be633849713d60154cb)
 
 ## Features
 
