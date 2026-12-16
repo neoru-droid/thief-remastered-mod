@@ -1,7 +1,7 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/thief-remastered/)
 
-# Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.1 [EN / RU]
+# Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.1.1 [EN / RU]
 
 In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The Dark Project Remastered** (verified on Steam build `27330325`, Windows and Steam Deck). All releases are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
@@ -9,12 +9,12 @@ In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The 
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33)
 
-![Garrett's Stash v1.1 cover](docs/cover_wide_en.png)
+![Garrett's Stash v1.1.1 cover](docs/cover_wide_en.png)
 
 ## Download
 
-- **[Thief_Remastered_ModMenu_v1.1.zip](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_Remastered_ModMenu_v1.1.zip)** (in-game menu + bilingual `.CT`) · [VirusTotal (0 / 67)](https://www.virustotal.com/gui/file/3772ec27dd24e3030786fcfa3f14445bd8fdee4548fdffd63f96575ee77ce78d) · [version.dll VT (0 / 68)](https://www.virustotal.com/gui/file/f287cce06280131e4fc4db0f01d90bf3f3ca9786929940ad9d2a32eed8cb6584)
-- **[Thief_The_Dark_Project_Remastered_v1.1.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 61)](https://www.virustotal.com/gui/file/8debba8f6b42050c050018e6e6de44d745354256fc9c7be633849713d60154cb)
+- **[Thief_Remastered_ModMenu_v1.1.1.zip](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_Remastered_ModMenu_v1.1.1.zip)** (in-game menu + bilingual `.CT`) · [VirusTotal (0 / 65)](https://www.virustotal.com/gui/file/af5bf2a895c680aee0c93776095adc24af311a9171c56197ce8bb8311eeb7204) · [version.dll VT (0 / 68)](https://www.virustotal.com/gui/file/b71ef7ebc9a05d91c69f7097fd0938a5e7d344ad6ea400fbd8fe5696dfc830ab)
+- **[Thief_The_Dark_Project_Remastered_v1.1.1.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.1.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 60)](https://www.virustotal.com/gui/file/cd738a24f34bb50bb34b9cdf5e8e2777538eb9a97e2bb562896859474c04f16d)
 
 ## Features
 
