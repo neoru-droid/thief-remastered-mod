@@ -1,25 +1,25 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/thief-remastered/)
 
-# Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.1.1 [EN / RU]
+# Thief: The Dark Project Remastered - Garrett's Stash Mod Menu v1.1.2 [EN / RU]
 
 In-game mod menu (+24) and standalone Cheat Engine table (+17) for **Thief: The Dark Project Remastered** (verified on Steam build `27330325`, Windows and Steam Deck). All releases are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is voluntary.
 
 **[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/thief-remastered/)**
 
-Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33)
+Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/c370e974-b349-4e15-9bf5-2b5f2bca2725)
 
-![Garrett's Stash v1.1.1 cover](docs/cover_wide_en.png)
+![Garrett's Stash v1.1.2 cover](docs/cover_wide_en.png)
 
 ## Download
 
-- **[Thief_Remastered_ModMenu_v1.1.1.zip](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_Remastered_ModMenu_v1.1.1.zip)** (in-game menu + bilingual `.CT`) · [VirusTotal (0 / 65)](https://www.virustotal.com/gui/file/af5bf2a895c680aee0c93776095adc24af311a9171c56197ce8bb8311eeb7204) · [version.dll VT (0 / 68)](https://www.virustotal.com/gui/file/b71ef7ebc9a05d91c69f7097fd0938a5e7d344ad6ea400fbd8fe5696dfc830ab)
-- **[Thief_The_Dark_Project_Remastered_v1.1.1.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.1.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 60)](https://www.virustotal.com/gui/file/cd738a24f34bb50bb34b9cdf5e8e2777538eb9a97e2bb562896859474c04f16d)
+- **[Thief_Remastered_ModMenu_v1.1.2.zip](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_Remastered_ModMenu_v1.1.2.zip)** (in-game menu + bilingual `.CT`) · [VirusTotal (0 / 67)](https://www.virustotal.com/gui/file/38a28f72836bbbef155170c9f24c0a944b4810ea37edd56e42056aa5ffef9f35) · [version.dll VT (0 / 69)](https://www.virustotal.com/gui/file/4618b1b5fa0cb4390ab2fb5fd6d3b6aff5af79ceb1310e053accdf473c23c23a)
+- **[Thief_The_Dark_Project_Remastered_v1.1.2.CT](https://github.com/neoru-droid/thief-remastered-mod/releases/latest/download/Thief_The_Dark_Project_Remastered_v1.1.2.CT)** (standalone English Cheat Engine table) · [VirusTotal (0 / 60)](https://www.virustotal.com/gui/file/cd738a24f34bb50bb34b9cdf5e8e2777538eb9a97e2bb562896859474c04f16d)
 
 ## Features
 
 - **Stealth & AI:** Light Gem 0% or dim twilight cap, quiet footsteps, instant guard alert reset, freeze AI guards, god mode, infinite underwater air, and noclip flight.
-- **Quiver & Gear:** infinite arrows and consumables, instant lockpicking, free pre-mission shop, loot highlight and collect, +500 gold button, and direct spawning for all arrow types, bombs, mines, potions, and lockpicks.
+- **Quiver & Gear:** infinite arrows and consumables, instant lockpicking, free pre-mission shop, 2D Loot ESP markers through walls (value & distance in EN/RU + SelfIllum), honest mission loot collector via `FrobExecute` (counts into HUD & mission `Total` without the 16-item cap), +500 gold button, and direct spawning for all arrow types, bombs, mines, potions, and lockpicks.
 - **Beacons & Sandbox:** 3 teleport beacons with position rollback, unstick player, game speed, player speed, jump boost, damage multiplier, one-hit kill, full health restore, Ghost / Full Quiver presets, and full panic reset (`Alt+0`).
 
 ## Screenshots
@@ -58,14 +58,14 @@ Mirror: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/re
 
 **[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/thief-remastered/)**
 
-Зеркало: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/dbe332a7-cc30-4a99-807e-0db97b700c33) · [Telegram @neoru_droid](https://t.me/neoru_droid)
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/thief-remastered-mod/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/c370e974-b349-4e15-9bf5-2b5f2bca2725) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ![Обложка мод-меню «Тайник Гарретта» для Thief: The Dark Project Remastered](docs/cover_wide.png)
 
 ## Что внутри
 
 - **Тень и стража:** Светокристалл 0% или сумрак, тихие шаги, сброс тревоги, заморозка стражи, бессмертие, бесконечный воздух под водой и полёт сквозь стены.
-- **Колчан и снаряжение:** бесконечные стрелы и расходники, быстрый взлом замков, бесплатная лавка перед миссией, подсветка и сбор лута, +500 золота и выдача любых стрел, бомб, мин, зелий и отмычек прямо в инвентарь.
+- **Колчан и снаряжение:** бесконечные стрелы и расходники, быстрый взлом замков, бесплатная лавка перед миссией, 2D-подсветка лута сквозь стены (золотые маркеры с ценой и расстоянием + подсветка моделей), честный сбор добычи миссии через движок с зачётом в HUD и статистику (`Total`), +500 золота и выдача любых стрел, бомб, мин, зелий и отмычек прямо в инвентарь.
 - **Маяки и песочница:** 3 маяка телепорта с откатом позиции, кнопка освобождения при застревании, скорость мира и Гарретта, сила прыжка, множитель урона, убийство с одного удара, полное лечение, пресеты «Призрак» и «Весь колчан», плюс полный сброс всех правок (**Alt+0**).
 
 ## Скриншоты из игры
